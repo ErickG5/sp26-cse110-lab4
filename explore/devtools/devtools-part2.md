@@ -1,0 +1,2 @@
+1. The bug is in `calculateSum()` — `num1` and `num2` are strings because `.value` on an input element always returns a string. So `num1 + num2` does string concatenation instead of addition. Entering `2` and `3` gives `"23"` instead of `5`.
+2. Fix `calculateSum()` to convert both parameters to numbers using `Number()` before adding.
